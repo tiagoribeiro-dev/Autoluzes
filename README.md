@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Autoluzes — Community Road-Safety App
 
-## Getting Started
+Drivers rarely know when one of their car lights is out. **Autoluzes** lets anyone report a broken light on another car by its licence plate, and the owner gets an instant, friendly alert — no fines, just neighbours looking out for each other.
 
-First, run the development server:
+## Features
+
+- **Report a broken light** — enter the licence plate, choose the light and optionally add a photo.
+- **AI photo analysis** — Google Gemini checks the uploaded photo to identify which light is out.
+- **Instant email alerts** — vehicle owners are notified as soon as a report arrives (Resend).
+- **Vehicles & reports** — register your cars, see reports sent and received, and acknowledge fixes.
+- **Accounts** — sign-up with email verification and password reset (NextAuth).
+- **Anonymous reporting** and a **bilingual** Portuguese / English interface (next-intl).
+
+## Tech stack
+
+Next.js 16 · React 19 · TypeScript · MongoDB + Mongoose · NextAuth · Google Gemini API · Resend · next-intl · Zod · Tailwind CSS
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/Kayo04/Autoluzes.git
+cd Autoluzes
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Create a `.env.local` file:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```env
+MONGODB_URI=
+NEXTAUTH_URL=http://localhost:3000
+NEXTAUTH_SECRET=
+GEMINI_API_KEY=
+RESEND_API_KEY=
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev   # http://localhost:3000
+```
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Tiago Ribeiro** — [LinkedIn](https://www.linkedin.com/in/tiago-dos-santos-ribeiro-4b8572200/) · [GitHub](https://github.com/Kayo04)
